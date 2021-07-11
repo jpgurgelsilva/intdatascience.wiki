@@ -13,11 +13,11 @@ Terceiro quartil: valor maior que 75% de todos os valores.
 
 3. Medidas estatísticas bivariadas atuam em pares de atributos. Uma estatística bivariada usualmente empregada em pares de atributos contínuos é a covariância e a correlação graficamente representadas. Quando os atributos são categóricos, a ideia de frequência pode ser aplicada em uma tabela de contingência.
 
-![Covariância e correlação](https://imgur.com/NYLtrms)
+![Covariância e correlação](https://i.imgur.com/NYLtrms.png)
 
-![Covariância e correlação em gráficos](https://imgur.com/DWF0ylb)
+![Covariância e correlação em gráficos](https://i.imgur.com/DWF0ylb.png)
 
-![Tabela de contingência](https://imgur.com/0mgNM9n)
+![Tabela de contingência](https://i.imgur.com/0mgNM9n.png)
 
 
 
