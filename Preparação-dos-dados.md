@@ -61,6 +61,6 @@ Técnicas para tratamento e transformação de dados
 
 Tais atributos, contudo, não possuem um significado semântico, sendo de difícil interpretação. Cada instância (ou objeto) pode ser considerada um ponto cujas coordenadas são dadas pelos valores dos atributos. Nesta forma de representação, assumimos um modelo matemático em que os valores dos atributos são interpretados como coordenadas cartesianas.
 
-![PCA](https://i.imgur.com/fdK3MHO.png)
+![PCA](https://i.imgur.com/OHjNrhU.png)
 
 
