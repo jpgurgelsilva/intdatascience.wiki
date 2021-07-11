@@ -2,9 +2,7 @@ A análise exploratória via técnicas estatísticas ou de visualização revela
 
 1. A medida de frequência conta quantas vezes um determinado valor aparece em um atributo. A medida de frequência também pode ser relativa, indicando a sua porcentagem. No caso de atributos contínuos, a frequência da ocorrência de valores é analisada por meio de histogramas. A quantidade e a espessura dos atributos precisam ser especificadas e afetam a forma do histograma.
 
-2. Medidas estatísticas para atributos contínuos e univariados  
-
-Ex: 
+2. Medidas estatísticas para atributos contínuos e univariados, como:  
 
 Média: valor médio (soma de todos os valores dividida pelo número de valores);  
 Moda: valor mais frequente;  
