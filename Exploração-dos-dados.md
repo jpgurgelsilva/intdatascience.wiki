@@ -5,6 +5,7 @@ A análise exploratória via técnicas estatísticas ou de visualização revela
 2. Medidas estatísticas para atributos contínuos e univariados  
 
 Ex: 
+
 Média: valor médio (soma de todos os valores dividida pelo número de valores);  
 Moda: valor mais frequente;  
 Primeiro quartil: valor maior que 25% de todos os valores;  
