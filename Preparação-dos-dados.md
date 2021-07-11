@@ -37,3 +37,30 @@ Dados de alta qualidade precisam passar por um conjunto de critérios:
 4. Consistência: o grau em que um conjunto de medidas é equivalente em todos os sistemas
 5. Uniformidade: o grau em que as medidas de um conjunto de dados são especificadas usando as mesmas unidades de medida em todos os sistemas
 
+Técnicas para tratamento e transformação de dados
+
+1. Para o tratamento de dados faltantes existem basicamente duas ações: (a) ignorar as instâncias quando sua porcentagem não é grande se comparada ao conjunto total dos dados e (b) estimar o valor dos dados faltantes é a abordagem típica em problemas reais e depende do tipo de dado.
+
+(!) O tratamento de dados faltantes pode introduzir mudanças estatísticas significativas nos dados, podendo interferir na geração de modelos e, consequentemente, na análise dos resultados.
+
+2. A definição do que é uma informação discrepante, conhecida como outlier, depende do problema e da própria distribuição dos dados. Assumindo que os dados seguem uma distribuição normal, o método Z-value permite identificar outliers no contexto univariado.
+
+![Método Z-value univariado](https://i.imgur.com/3qjzpej.png)
+
+3. A transformações de atributos como agregação, categorização e geração de novos atributos são extremamente úteis. Tais transformações impactam no número de objetos e de atributos contidos no conjunto de dados. 
+
+(a) Existem, contudo, transformações que não afetam o número de objetos e atributos, mas que são indispensáveis para o bom desempenho de métodos descritivos e preditivos, como: escala, normalização e padronização. Transformações de escala, normalização e padronização evitam que o agrupamento de dados privilegiem certos atributos em detrimento de outros.
+
+![Escala, normalização e padronização](https://i.imgur.com/nA8v6x4.png)
+
+(b) A Análise de Componentes Principais (PCA) permite reduzir a dimensão (número de atributos) dos dados criando novos atributos cujo conteúdo corresponde aos coeficientes associados às direções de maior variabilidade (direções principais). A técnica PCA busca encontrar um conjunto de vetores-base que estejam alinhados com as direções de maior variação dos dados. Essa nova representação possibilita:
+
+1. A representação dos dados com um conjunto menor de atributos, pois os coeficientes próximos de zero podem ser desconsiderados;  
+2. A visualização dos dados a partir das duas direções principais (maior variação dos dados)
+3. A utilização dos coeficientes associados às direções principais como atributos no lugar dos atributos originais.
+
+Tais atributos, contudo, não possuem um significado semântico, sendo de difícil interpretação. Cada instância (ou objeto) pode ser considerada um ponto cujas coordenadas são dadas pelos valores dos atributos. Nesta forma de representação, assumimos um modelo matemático em que os valores dos atributos são interpretados como coordenadas cartesianas.
+
+![PCA](https://imgur.com/31e24937-aa3f-414f-847e-30ca4a9b0cf7)
+
+
