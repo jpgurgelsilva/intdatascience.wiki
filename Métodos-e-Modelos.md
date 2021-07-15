@@ -61,9 +61,13 @@ Definida a métrica de similaridade entre os elementos, define-se a técnica par
 
 1. O método Kmeans parte dos centroides e de uma quantidade definida  de grupos para agrupar as instâncias por proximidade em um espaço cartesiano. Todavia, para definir os centroides e o número de grupos, repete-se um processo de calcular o centroides assumindo uma dada quantidade de grupos para então recalcular a quantidade de grupos a partir dos novos centroides, isto até estabilizar a mudança de grupos. 
 
+![Kmeans](https://i.imgur.com/j2iMAQv.png)
+
 (!) O método Kmeans pode ser de difícil adaptação para dados não cartesianos, como séries temporais, embora existam versões que utilizam somente a função de similaridade, e, tende a encontrar grupos contidos em regiões convexas do espaço. 
 
 2. Já o método do Agrupamento hierárquico busca identificar grupos de objetos semelhantes utilizando estratégias de divisão sucessiva do conjunto de dados original até que algum critério aponte o momento de parada (particionamento), seguida do agrupamento sucessivo até que algum critério também indique a parada (agrupamento aglomerativo). Dado que o algoritmo calcula a distância entre pares de elementos, para determinar a similaridade entre diferentes grupos pode-se usar a menor ou a maior distância entre os elementos de cada conjuntos, bem como a distância média entre pares de elementos dos conjuntos. Por fim, o dendograma é a representação visual da hierarquia de grupos. 
+
+![Agrupamento hierárquico](https://i.imgur.com/aVuWE6g.png)
 
 (!) O Agrupamento hierárquico permite visualizar a construção dos grupos embora possa se tornar confuso quando muitos dados e tem maior custo de processamento. 
 
@@ -71,9 +75,13 @@ Definida a métrica de similaridade entre os elementos, define-se a técnica par
 
 **Modelos de regressão**
 
-Modelos matemáticos que se comportam aproximadamente como os dados supervisionados para prever resultados desconhecidos. A regressão linear parte da sua expressão algébrica para calcular coeficiente de modo a minimizar o erro entre os modelos e os dados, a partir de métodos de otimização ou encontrando os mínimos quadrados. Assim os coeficientes de maior magnitude apontam a importância do atributo na predição do modelo. 
+Modelos matemáticos que se comportam aproximadamente como os dados supervisionados para prever resultados desconhecidos. A regressão linear parte da sua expressão algébrica (y = a * x + b) para calcular coeficiente de modo a minimizar o erro entre os modelos e os dados, a partir de métodos de otimização ou encontrando os mínimos quadrados. Assim os coeficientes de maior magnitude apontam a importância do atributo na predição do modelo.
+
+![Regressão](https://i.imgur.com/K6ggqbF.png) 
 
 A validação do modelo é feita através dos dados de treinamento, desejavelmente a partir de amostras randômicas (validação cruzada). O coeficiente de erro final é dados pela média dos coeficientes de cada amostra.
+
+![Erro total](https://i.imgur.com/Nw5JX71.png)
 
 (!) No calculo de regressão os atributos devem estar normalizados e sem outliers. Se a diferença entre o menor e maior valor de atributo (ou da variável de predição) é muito grande aplica-se a transformação de valores antes da regressão. Também, atributos altamente correlacionados não devem ser utilizados simultaneamente no modelo pois dificulta o cálculo dos coeficientes. 
 
@@ -86,17 +94,25 @@ Modelos de classificação buscam encontrar um modelo matemático capaz de class
 
 1. A técnica de Vizinhos mais próximos opera no espaço cartesiano ou em matrizes de distância. A partir dos dados e grupos de treinamento atribua-se um objeto desconhecido com a maior frequência de vizinhos mais próximos. 
 
+![Vizinhos mais próximos](https://i.imgur.com/qNyPdys.png)
+
 (!) É difícil determinar o número de vizinhos a ser considerado, bem como dificulta o modelo a presença de outliers e seu custo operacional pode não ser baixo. 
 
 2. A técnica de Regressão logística parte da função logística divide o eixo X do espaço cartesiano em duas partes, em que um grupo fica na parte negativa com valores menores do que 0.5 e outro que fica na parte positiva com valores maiores do que 0.5. Dessa forma mede-se probabilidade de um dado objeto pertencer a uma destas classes. Como os objetos têm muitos atributos substitui-se a variável x da equação por uma equação linear. 
 
+![Regressão logística](https://i.imgur.com/jkVx1ir.png)
+
 3. A técnica Naive Bayes constrói um modelo de classificação a partir de duas hipóteses: a distribuição de probabilidade conjunta dos atributos e das classes é conhecida, e, os atributos são todos estatisticamente independentemente distribuídos. Conhecidas a probabilidade de cada uma das classes e as probabilidades condicionais de cada atributo dadas às classes, pode-se estimar a classe de um dado objeto como aquela com maior probabilidade de ocorrência. 
+
+![Naive Bayes](https://i.imgur.com/q4vBBYU.png)
 
 (!) A técnica Naive Bayes não considera a relação entre os atributos pois assume que são independentes e torna-se mais complexa quando os atributos são contínuos.
 
 A técnicas de classificação podem ser avaliadas a partir do uso de matrizes de e confusão. Assim é avaliado quantos elementos foram classificados corretos. O classificador ideal é o que tem Sensitividade próxima de 01 (um) e a Taxa de Falso Positivo próximo de 0 (zero). 
 
 4. De forma similar ao método de regressão logística, a técnica de Máquina de Vetor de Suporte (Support Vector Machine – SVM) busca encontrar um modelo linear (plano) que separe objetos distribuídos em duas classes (classificação binária). Muitos modelos lineares podem dividir os objetos em duas classe, porém a SVM encontra o modelo linear mais distante das duas classes a partir da definição de um subconjunto de objetos/vetores de suporte.
+
+![SVM](https://i.imgur.com/mZxnpTT.png)
 
 (!) A SVM possibilita ainda o uso dos kernels, mecanismo que permite o mapeamento de pontos de um modelo linear em dimensões mais elevadas.
 
@@ -105,6 +121,8 @@ A técnicas de classificação podem ser avaliadas a partir do uso de matrizes d
 a. Qual atributo deve ser escolhido como particionador;  
 b. Escolhido o atributo, que valor utilizar no particionamento e  
 c. Quando parar o processo de particionamento. Uma estratégia possível utilizada por vários algoritmos é testar todas as divisões possíveis para todos os atributos, escolhendo aquela que melhor satisfaz algum critério de qualidade.
+
+![Árvores de decisão](https://i.imgur.com/mwojEO7.png)
 
 Um critério de qualidade bastante utilizado é o índice de Gini, que mede o quão pura é uma região do espaço. Índice de Gini igual ou mais próximo de zero indica que a região contém objetos pertencentes a apenas uma classe, sendo a mais pura possível.
 
