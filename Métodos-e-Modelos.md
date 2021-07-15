@@ -108,8 +108,6 @@ Modelos de classificação buscam encontrar um modelo matemático capaz de class
 
 (!) A técnica Naive Bayes não considera a relação entre os atributos pois assume que são independentes e torna-se mais complexa quando os atributos são contínuos.
 
-A técnicas de classificação podem ser avaliadas a partir do uso de matrizes de e confusão. Assim é avaliado quantos elementos foram classificados corretos. O classificador ideal é o que tem Sensitividade próxima de 01 (um) e a Taxa de Falso Positivo próximo de 0 (zero). 
-
 4. De forma similar ao método de regressão logística, a técnica de Máquina de Vetor de Suporte (Support Vector Machine – SVM) busca encontrar um modelo linear (plano) que separe objetos distribuídos em duas classes (classificação binária). Muitos modelos lineares podem dividir os objetos em duas classe, porém a SVM encontra o modelo linear mais distante das duas classes a partir da definição de um subconjunto de objetos/vetores de suporte.
 
 ![SVM](https://i.imgur.com/mZxnpTT.png)
