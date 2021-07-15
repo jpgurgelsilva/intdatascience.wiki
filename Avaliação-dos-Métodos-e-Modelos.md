@@ -13,10 +13,23 @@ Uma das medidas de desempenho para métodos de agrupamento é a soma da média d
 ![centroides](https://i.imgur.com/P1lmmYl.png)
 
 
-**Avaliando métodos preditivos **
+**Avaliando métodos preditivos**
 
 Métodos preditivos são supervisionados, portanto, possuem um conjunto de treinamento que pode ser utilizado também para avaliar a qualidade do modelo.
 
 O modelo gerado pode apresentar overfitting. Não devem ser utilizados os mesmos dados para treinamento e avaliação do modelo. A avaliação de um método preditivo deve ser feita dividindo o dado de treinamento em duas partes:  uma de treinamento de fato e outra para avaliação do modelo. Em métodos supervisionados, os dados de treinamento são utilizados para teste, mas são divididos em treino e teste para contornar a questão do overfitting.
 
 ![overfitting](https://i.imgur.com/TbOco69.png)
+
+**Avaliando modelos de classificação**
+
+A partir da matriz de confusão, define-se um conjunto de medidas de qualidade. A matriz de confusão é um dos mecanismos mais utilizados para avaliar o desempenho de classificadores binários, isto é, classificadores que devem decidir entre duas classes e que podem ser interpretados como: positivo e negativo
+
+Verdadeiro positivo (VP): número de objetos da classe positivo que são preditos pelo classificador como positivo.
+Falso positivo (FP): número de objetos da classe negativo que são preditos pelo classificador como positivo.
+Verdadeiro negativo (VN): número de objetos da classe negativo que são preditos pelo classificador como negativo. 
+Falso negativo (FN): número de objetos da classe positivo que são preditos pelo classificador como negativo.
+
+![Matriz de confusão](https://i.imgur.com/GMl0bLt.png)
+
+A técnicas de classificação podem ser avaliadas a partir do uso de matrizes de e confusão. Assim é avaliado quantos elementos foram classificados corretos. O classificador ideal é o que tem Sensitividade próxima de 01 (um) e a Taxa de Falso Positivo próximo de 0 (zero). 
